@@ -49,13 +49,10 @@ Website
 - Connect using EC2 Instance Connect or SSH.
 
 ### 4. Install Apache Web Server
-
-```bash
-sudo yum update -y
-sudo yum install httpd -y
+sudo dnf update -y
+sudo dnf install httpd -y
 sudo systemctl start httpd
 sudo systemctl enable httpd
-```
 
 ### 5. Create Website
 
@@ -87,3 +84,18 @@ Successfully hosted a simple website using Amazon EC2 and Apache Web Server.
 ## Cleanup
 - Stop or terminate the EC2 instance when it is no longer needed.
 - Delete unused resources to avoid unnecessary AWS charges.
+
+
+## Project Screenshots
+
+### 1. EC2 Instance Running
+![EC2 Instance](ec2-instance.png)
+
+### 2. Security Group Configuration
+![Security Group](security-group.png)
+
+### 3. Apache Web Server Running
+![Apache Running](Apache-running.png)
+
+### 4. Website Hosted on EC2
+![Website Hosted](website-host.png)
