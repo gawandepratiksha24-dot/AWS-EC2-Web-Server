@@ -51,8 +51,8 @@ Website
 ### 4. Install Apache Web Server
 
 ```bash
-sudo yum update -y
-sudo yum install httpd -y
+sudo dnf update -y
+sudo dnf install httpd -y
 sudo systemctl start httpd
 sudo systemctl enable httpd
 ```
