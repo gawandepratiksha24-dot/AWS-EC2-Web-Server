@@ -63,6 +63,7 @@ sudo systemctl enable httpd
 echo "<h1>My First AWS EC2 Web Server</h1>" | sudo tee /var/www/html/index.html
 ```
 
+
 ### 6. Test Web Server
 - Copy the EC2 Public IPv4 address.
 - Open a browser.
